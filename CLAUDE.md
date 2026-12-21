@@ -967,6 +967,10 @@ stacked photo (the Saint Laurent glasses) renders as a stack on the results pane
   (fonts, hexes) and the repo's logo files:** https://claude.ai/artifact/6k92Pc7pWwwyXZrQNTdJK9 — private to Cath until she
   shares it. Fonts: DM Serif Display · Jost · DM Sans · Lora · Dancing Script (signature only). ⚠️ **Update the kit if a
   brand colour or font ever changes.** Caroline's exact font question was not yet relayed — ask.
+  ▶ **HER EDITS TO THE KIT, SAME DAY:** removed "real photos only" and "no AI backgrounds" (Claude had generalised them from
+  ONE Contact-page call — never her rule); quote now ends *"I created this with all my love and intention"*. ⭐ **SOCIAL
+  POSTS NOW AIM AT WOMEN 35 TO 55 — Caroline's suggestion, Cath agreed. THIS IS A MARKETING FOCUS ONLY: the app stays open
+  to every woman 18 to 80+, and is never to be narrowed or to ask a woman's age because of it.**
 - **Fiverr:** two off-brand rounds; she asked them ONLY to fix two spellings ("Analize", "quizz"), then done.
   Claude built 6 replacement posts in her brand (sent in-session, not committed). **She posted "A stylist in
   your pocket" 2026-10-02; five unposted** (Ask your stylist · Star of the Week DVF Jeanne · quiz sliders ·
