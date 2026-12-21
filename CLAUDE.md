@@ -962,6 +962,11 @@ stacked photo (the Saint Laurent glasses) renders as a stack on the results pane
 - **Plausible analytics is live** — a login, not a build. Ask whether she can get in, then read it with her.
 
 ### 🎨 CONTENT / MARKETING
+- 👩‍🎓 **CAROLINE, SOCIAL MEDIA ASSISTANT/INTERN — HIRED 2026-12-21.** College student; proposed start **Jan 11, 2027**, 16
+  weeks (the semester). She has her own growth ideas. ▶ **BRAND KIT built for her the same day, from the LIVE `styles.css`
+  (fonts, hexes) and the repo's logo files:** https://claude.ai/artifact/6k92Pc7pWwwyXZrQNTdJK9 — private to Cath until she
+  shares it. Fonts: DM Serif Display · Jost · DM Sans · Lora · Dancing Script (signature only). ⚠️ **Update the kit if a
+  brand colour or font ever changes.** Caroline's exact font question was not yet relayed — ask.
 - **Fiverr:** two off-brand rounds; she asked them ONLY to fix two spellings ("Analize", "quizz"), then done.
   Claude built 6 replacement posts in her brand (sent in-session, not committed). **She posted "A stylist in
   your pocket" 2026-10-02; five unposted** (Ask your stylist · Star of the Week DVF Jeanne · quiz sliders ·
